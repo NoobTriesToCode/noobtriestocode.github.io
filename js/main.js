@@ -10,6 +10,16 @@ const GITHUB_REPO_BASE = "https://github.com/NoobTriesToCode/archivo-weazel-news
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
 const NEWSPAPER_COVERS = [
     {
+        id: 16,
+        date: "30 Noviembre 2026",
+        category: "Periódico",
+        title: "UNA VISITA SORPRESA - ABDUCCIÓN EN LOS SANTOS",
+        summary: "Jueves 26 de noviembre. Llamada del jefe. Fran Medina nos cita en el lago de las montañas Tataviam, cerca de la presa.",
+        index: ["UN DÍA AJETREADO", "GOLDEN LABEL TOMAN EL BAHAMAS MAMAS", "NI MISS NI MISTER LOS SANTOS", "ATRACO EN LA JOYERIA", "LOS AMIGOS", "OBITUARIO", "SECCIÓN DE PUBLICIDAD", "SECCIÓN DE ENTRETENIMIENTO"],
+        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/30-11/30-11-p%C3%A1gina001.png",
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/30-11`
+    },
+    {
         id: 15,
         date: "23 Noviembre 2026",
         category: "Especial",
@@ -17,7 +27,7 @@ const NEWSPAPER_COVERS = [
         summary: "Julio Page - Weazel News. Luces, sombras y los secretos no contrados tras las placas de Los Santos",
         index: ["EL SILLÓN DE MANDO", "VOCES TRAS EL UNIFORME", "CASOS EN LA PENUMBRA", "EL VEREDICTO DE LA CALLE"],
         coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Especiales/Bajo%20la%20estrella%20met%C3%A1lica/Bajo%20la%20estrella%20met%C3%A1lica-p%C3%A1gina001.png",
-        githubUrl: `${GITHUB_REPO_BASE}/tree/main/Especiales/Bajo la estrella metálica`
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Bajo la estrella metálica`
     },
     {
         id: 14,
@@ -27,7 +37,7 @@ const NEWSPAPER_COVERS = [
         summary: "El pasado 19 de noviembre, el Hospital Pillbox de Los Santos fue escenario de un tiroteo protagonizado presuntamente por una mujer que habría atropellado y abierto fuego en las inmediaciones de la entrada del ccentro sanitario.",
         index: ["TIROTEO EN EL HOSPITAL", "CAMPAÑA DE DONACIÓN DE SANGRE", "COSPLAY PARTY EN EL SHUFFLE HUB", "INAUGURACIÓN DE EL NIDO", "NOCHES DE LEONIDAS", "SECCIÓN DE CLASIFICADOS", "SECCIÓN DE ENTRETENIMIENTO"],
         coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/23-11/23-11-p%C3%A1gina001.png",
-        githubUrl: `${GITHUB_REPO_BASE}/tree/main/Periodicos/23-11`
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/23-11`
     },
     {
         id: 13,
