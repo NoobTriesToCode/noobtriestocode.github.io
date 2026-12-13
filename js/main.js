@@ -329,6 +329,7 @@ function selectSubtitle() {
         "Oyeeee....!!.",
         "¿Hay alguien por ahí?.",
         "El Weazel es un campo de nabos.",
+        "Si la forguneta tiene camuflaje camaleónico, somos nosotros",
     ]
 
     document.getElementById('subtitulo').innerText = subtitles[Math.floor(Math.random() * subtitles.length)];
