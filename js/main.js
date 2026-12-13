@@ -34,7 +34,7 @@ const NEWSPAPER_COVERS = [
         date: "23 Noviembre 2026",
         category: "Especial",
         title: "Bajo la estrella metálica",
-        summary: "Julio Page - Weazel News. Luces, sombras y los secretos no contrados tras las placas de Los Santos",
+        summary: "Juno Page - Weazel News. Luces, sombras y los secretos no contrados tras las placas de Los Santos",
         index: ["EL SILLÓN DE MANDO", "VOCES TRAS EL UNIFORME", "CASOS EN LA PENUMBRA", "EL VEREDICTO DE LA CALLE"],
         coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Especiales/Bajo%20la%20estrella%20met%C3%A1lica/Bajo%20la%20estrella%20met%C3%A1lica-p%C3%A1gina001.png",
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Bajo la estrella metálica`
