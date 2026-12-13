@@ -6,17 +6,28 @@
  * ============================================================================
  */
 const GITHUB_REPO_BASE = "https://github.com/NoobTriesToCode/archivo-weazel-news";
+const GITHUB_COVER_URL = "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main"
 
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
 const NEWSPAPER_COVERS = [
+    {
+        id: 18,
+        date: "14 Diciembre 2026",
+        category: "Periódico",
+        title: "SANTA LLEGA A SAN ANDREAS CON REGALOS Y ENEMIGOS - UNA NAVIDAD ATROPELLADA",
+        summary: "La navidad se ha teñido de incertidumbre en Los Santos tras la aparición de Snowy, una misteriosa criatura que protagonizó ataques tanto en la Comisaríoa como en el Hospital de la ciudad",
+        index: ["TERROR EN LOS SANTOS", "SNOWVILLE", "UNA CARRERA SOBRE NIEVE", "LOS MONSTER TRUCKS DEL D69", "LA GENTE LLAMA Y NO ESPERA", "!ODIO LA NAVIDAD¡", "SECCIÓN DE ENTRETENIMIENTO"],
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/14-12/14-12-p%C3%A1gina001.png`,
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/14-12`
+    },
     {
         id: 17,
         date: "07 Diciembre 2026",
         category: "Periódico",
         title: "VISITA GUIADA A FORT ZANCUDO - LA BASE MILITAR DESDE DENTRO",
-        summary: "Dis cazas para pilotos de élite, helicópteros y una gran nave que mueve las hélices a su antojo, de esta última el hermano del teniente nos hizo una fantástica demostración.",
+        summary: "Dos cazas para pilotos de élite, helicópteros y una gran nave que mueve las hélices a su antojo, de esta última el hermano del teniente nos hizo una fantástica demostración.",
         index: ["VISITA GUIADA A FORT ZANCUDO", "DE NIEVE Y FUEGO", "REINAUGURACIÓN DEL VANILLA", "MOVIDA EN LA ZONA ALTA", "LA PÉRDIDA COMO APRENDIZAJE", "REFLEXION DE UN CIUDADANO ANÓNIMO", "SECCIÓN DE PUBLICIDAD", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/07-12/07-12-p%C3%A1gina001.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/07-12/07-12-p%C3%A1gina001.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/07-12`
     },
     {
@@ -26,7 +37,7 @@ const NEWSPAPER_COVERS = [
         title: "UNA VISITA SORPRESA - ABDUCCIÓN EN LOS SANTOS",
         summary: "Jueves 26 de noviembre. Llamada del jefe. Fran Medina nos cita en el lago de las montañas Tataviam, cerca de la presa.",
         index: ["UN DÍA AJETREADO", "GOLDEN LABEL TOMAN EL BAHAMAS MAMAS", "NI MISS NI MISTER LOS SANTOS", "ATRACO EN LA JOYERIA", "LOS AMIGOS", "OBITUARIO", "SECCIÓN DE PUBLICIDAD", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/30-11/30-11-p%C3%A1gina001.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/30-11/30-11-p%C3%A1gina001.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/30-11`
     },
     {
@@ -36,7 +47,7 @@ const NEWSPAPER_COVERS = [
         title: "Bajo la estrella metálica",
         summary: "Juno Page - Weazel News. Luces, sombras y los secretos no contrados tras las placas de Los Santos",
         index: ["EL SILLÓN DE MANDO", "VOCES TRAS EL UNIFORME", "CASOS EN LA PENUMBRA", "EL VEREDICTO DE LA CALLE"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Especiales/Bajo%20la%20estrella%20met%C3%A1lica/Bajo%20la%20estrella%20met%C3%A1lica-p%C3%A1gina001.png",
+        coverUrl: `${GITHUB_COVER_URL}/Especiales/Bajo%20la%20estrella%20met%C3%A1lica/Bajo%20la%20estrella%20met%C3%A1lica-p%C3%A1gina001.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Bajo la estrella metálica`
     },
     {
@@ -46,7 +57,7 @@ const NEWSPAPER_COVERS = [
         title: "TIROTEO EN EL HOSPITAL - ¿QUEDAN LUGARES SEGUROS?",
         summary: "El pasado 19 de noviembre, el Hospital Pillbox de Los Santos fue escenario de un tiroteo protagonizado presuntamente por una mujer que habría atropellado y abierto fuego en las inmediaciones de la entrada del ccentro sanitario.",
         index: ["TIROTEO EN EL HOSPITAL", "CAMPAÑA DE DONACIÓN DE SANGRE", "COSPLAY PARTY EN EL SHUFFLE HUB", "INAUGURACIÓN DE EL NIDO", "NOCHES DE LEONIDAS", "SECCIÓN DE CLASIFICADOS", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/23-11/23-11-p%C3%A1gina001.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/23-11/23-11-p%C3%A1gina001.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/23-11`
     },
     {
@@ -56,7 +67,7 @@ const NEWSPAPER_COVERS = [
         title: "DÍA DE ELECCIONES - LA FIESTA DE LA DEMOCRÁCIA",
         summary: "Estas elecciones se recordarán, o no, principalmente por pasar desapercibidas. Ninguno de los dos partidos ha hecho campaña grandiosa, ni un baño de masas, mítines o el típico debate político.",
         index: ["ELECCIONES EN SAN ANDREAS", "GRAN PREMIO DE GÉNESIS CUMMUNITY", "APERTURA DEL WEED PARADISE", "SORTEO EN EL SANDY MALL", "PREGUNTAS AL AIRE", "SECCIÓN DE PUBLICIDAD", "SECCIÓN DE CLASIFICADOS", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/16-11/16-11-p%C3%A1gina001.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/16-11/16-11-p%C3%A1gina001.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/16-11`
     },
     {
@@ -66,7 +77,7 @@ const NEWSPAPER_COVERS = [
         title: "EL FUTURO DE LOS SANTOS - ELECCIONES GENERALES 15 DE NOVIEMBRE",
         summary: "Con motivo de la presentación de su compaña electoral, queremos conocer más de cerca al candidato, tanto en su faceta personal como política, descubrir qué le ha llevado a dar este paso y conocer las propuestas que plantea para el futuro de la ciudad.",
         index: ["ENTREVISTA PARTIDO A.L.M.A.", "ENTREVISTA PARTIDO GODOFREDO", "HIPSTERS EN EL BEAN MACHINE", "DE LA RADIO AL JUICIO", "DETRÁS DEL JUICIO", "SECCIÓN DE PUBLICIDAD", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/09-11/09-11-p%C3%A1gina001.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/09-11/09-11-p%C3%A1gina001.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/09-11`
     },
     {
@@ -76,7 +87,7 @@ const NEWSPAPER_COVERS = [
         title: "WEAZEL MAGAZINE - CEREBROS EN SHOCK",
         summary: "Edición especial de Halloween con reportajes sobre el miedo y fenómenos paranormales 2026.",
         index: ["ORIGEN DE HALLOWEEN", "¿QUÉ ES EL MIEDO?", "CEREBROS EN SHOCK", "RUTA FANTASMAL", "¿QUÉ SE COMEN EN TODOS LOS SANTOS?", "ZONA PUBLICITARIA", "ZONA DE OCIO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Revistas/Revista%20Halloween%202026/Revista%2003-11-p%C3%A1gina001.png",
+        coverUrl: `${GITHUB_COVER_URL}/Revistas/Revista%20Halloween%202026/Revista%2003-11-p%C3%A1gina001.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Revistas/Revista Halloween 2026`
     },
     {
@@ -86,7 +97,7 @@ const NEWSPAPER_COVERS = [
         title: "APAGÓN EN LOS SANTOS - ATENTADO A LA CIUDAD",
         index: ["LOS SANTOS A OSCURAS", "UN HALLOWEEN DE MIEDO", "ALERTA EN LOS SANTOS", "PASITO A PASITO", "RADIO GALAXIA LLEGA PARA DAR VOZ A LA CIUDADANIA", "NO PODEMOS AHORA - LA BALANZA DE LA VIDA", "A FUEGO LENTO - SECUESTRO EN EL D-69", "DE LA RADIO AL JUICIO - DIFAMACIONES EN LAS ONDAS", "LOS SANTOS RENACE"],
         summary: "Los Santos sufrío un apagón general alrededor de las 20:30 que se prolongó durante varias horas. Según fuentes oficiales de la Policía, el corte eléctrico fue provocado por bombas colocadas en als centrales eléctricas",
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/26-10/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/26-10/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/26-10`
     },
     {
@@ -96,7 +107,7 @@ const NEWSPAPER_COVERS = [
         title: "RENUNCIA EN BLOQUE - DESPEDIDA DE UN HÉROE",
         summary: "Sandy Shores. En un operativo llevado a cabo en Sandy Shores, el sargento primero Andoni Uriarte cayó abatido, parecer ser, por arma de fuego. Era un compañero querido por todos y que dió sus vida por la de otros",
         index: ["DESPEDIDA DE UN HÉROE Y RENUNCIA EN BLOQUE", "CUANDO EL WEAZEL SE QUEDÓ EN SILENCIO", "¿DÓNDE ESTÁ MI CABALLERO?", "SIN RODEOS", "UN INSTANTE PARA RECORDAR", "PRIMER PREMIO MELISSA BLACKWOOD", "FINALISTAS DEL CONCURSO", "ESTAMOS A SALVO", "EL TACO DICTA SENTENCIAL EN EL ASTILLERO", "SECCION DE ANUNCIOS", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/PERI%C3%93DICO%2021-09/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2021-09/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 21-09`
     },
     {
@@ -106,7 +117,7 @@ const NEWSPAPER_COVERS = [
         title: "SEMBRÓ EL PÁNICO - EXPLOSIONES POR DOQUIER",
         summary: "Las altas temperaturas y las ganas de fiesta se dieron cita en el Club Náutico, que durante la noche del viernes acogió una peculiar y refrescante fiesta hawaiana del semáforo, reuniendo a numerosos vecinos dispuestos a disfrutar de una noche diferente junto al mar.",
         index: ["EL CLUB NÁUTICO NOS TRASLADÓ A HAWAI EN UNA NOCHE PASADA POR AGUA", "PALETO SE LLENA DE ADRENALINA CON UN ESPECTACULAR TRIATLON", "VELOCIDAD, HUMO Y ADRENALINA: EL COMPRAVENTA PRENDE SANDY AIRLINES CON UNA CARRERA DRAG", "ESTUPOR EN SAN ANDREAS", "EXPLOSIONES SACUDEN LOS SANTOS Y SANDY SHORES", "SECCIÓN DE ANUNCIOS", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/PERI%C3%93DICO%2014-09/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2014-09/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 14-09`
     },
     {
@@ -116,7 +127,7 @@ const NEWSPAPER_COVERS = [
         title: "LOS SANTOS EN PELIGRO - AMENAZA DE BOMBA EN LA PRESA",
         summary: "Los Santos. Una llamada anónima a un periodista de Weazel News desencadenó una tarde de máxima tension en Los Santos, especialmente en los alrededores de la presa",
         index: ["LA CIUDAD DE LOS SANTOS, EN PELIGRO", "EL NUEVO GOBIERNO RESPONDE", "SECCIÓN DE CLASIFICADOS", "LA UNIVERSIDAD DE LOS SANTOS CELEBRA UNA GRADUACIÓN POR TODO LO ALTO", "EL OCIO SE RENUEVA", "GERRA, GLORIA Y MUCHO AURA", "LAS 7 ROSAS", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https:///raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/PERI%C3%93DICO%2006-09/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2006-09/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 06-09`
     },
     {
@@ -126,7 +137,7 @@ const NEWSPAPER_COVERS = [
         title: "WEAZEL MAGAZINE EDICIÓN VERANO 2026",
         summary: "La periodista Yolanda Castillo nos hace recordar la antigua y extendida tradición de pasar horas al quicio de las puertas en la época veraniega, disfrutando de las temperaturas más suaves y sobretodo de la compañía de quienes compartían pasión por hacer comunidad",
         index: ["A LA FRESCA", "CUIDA A TU MASCOTA TAMBIÉN EN VERANO", "MANUAL OFICIAL DE SUPERVIVENCIA PARA UNA BARBACOA FAMILIAR", "EL AIRE ACONDICIONADO: TU MEJOR ALIADO SI SABES UTILIZARLO", "LOS SANTOS PARANORMAL", "HORÓSCOPO DEL VERANO", "RINCONES CON ENCANTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Revistas/Weazel%20magazine%20VERANO%202026/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Revistas/Weazel%20magazine%20VERANO%202026/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Revistas/Weazel magazine VERANO 2026`
     },
     {
@@ -136,7 +147,7 @@ const NEWSPAPER_COVERS = [
         title: "NUEVA ETAPA COMIENZA - P.I.P.A. NOMBRADO GOBIERNO",
         summary: "El 24 de agosto era la fecha señalada para los miembros del P.I.P.A. el día de la investidura del nuevo gobierno de San Andreas. Todo está preparado en el auditorio, la seguridad, la comida y los ciudadanos, que esperan inquietos a los discursos de sus nuevos representantes.",
         index: ["UNA NUEVA ETAPA COMIENZA", "TIROTEO EN CANALES DEJA A UN AGENTE ABATIDO", "UNA PERSECUCIÓN A PASO DE TORTUGA TRAS EL ROBO DE UN TRACTOR", "GOLPES SIN TREGUA Y ALIANZAS INESPERADAS EN EL RING DE EL ASTILLERO", "ELEGANCIA SOBRE RUIDAS: COMPRAVENTA Y SICILIA SE UNEN PARA PREMIAR LOS MEJORES COCHES", "SECCIÓN DE CLASIFICADOS", "NUEVA TIENDA DE MASCOTAS ABRE SUS PUERTAS EN ALTA Y HAWICK", "SECUESTREO Y TENSIÓN EN EL SICILIA: UN HOMBRE ARMADO OBLIGA A INTERVENIA A LA POLICÍA", "EL REGALO SORPRESA DEL CASINO: ¿UNA BOLSA DE CAOCAÍNA?", "ROBO A UN TREN TERMINA EN UNA PERSECUCIÓN MASIVA", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/PERI%C3%93DICO%2030-08/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2030-08/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 30-08`
     },
     {
@@ -146,7 +157,7 @@ const NEWSPAPER_COVERS = [
         title: "MAYORÍA ABSOLUTA - P.I.P.A. GOBERNARÁ LOS SANTOS",
         summary: "El grupo P.I.P.A. se ha impuesto en las elecciones celebradas el lunes 17 de agostos de 2026, obteniendo una mayoría absoluta que le permitirá afrontar la nueva legislatura sin necesidad de acuerdos con la opocisición.",
         index: ["P.I.P.A. CONSIGUE LA MAYORÍA ABSOLUTA EN LAS ELECCIONES DE LOS SANTOS", "CRÓNICA DE UNA JORNADA ELECTORAL", "SECCIÓN DE CLASIFICADOS", "VELOCIDAD, ADRENALINA Y CAOS: EL YELLOW JACK DESTACÓ CON SU NOCHE DE CARRERAS OUTLAW", "LUCES, DSIFRACES Y CINE: EL RESTAURANTE SICILIA CELEBRA POR TODO LO ALTO EL COMPLEAÑOS DE HELENA", "EXPLOSIÓN EN SANDY SHORES EN PLENA JORNADA ELECTORAL", "EXPLOSIONES Y UN MISTERIOSO DESPLIEGUE EN LA CHATARRERÍA", "ALERTA EN LOS SANTOS: INFORMACIÓN DE PRIMERA MANO APUNTA A UN GRAN ATENTADO", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/PERI%C3%93DICO%2023-08/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2023-08/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 23-08`
     },
     {
@@ -156,7 +167,7 @@ const NEWSPAPER_COVERS = [
         title: "MÁS SUCESOS EXTRAÑOS - LLUVIA DE ASTRONAUTAS",
         summary: "Una escena digna de una película de ciencia ficción sorprendió este martes a varios conductores en las inmediaciones del estudio de cine, donde fueron encontrados varios individuos vestidos con trajes de astronauta tirados en la carretera.",
         index: ["MISTERIO EN LOS SANTOS: ASTRONAUTAS APARECEN TIRADOS EN PLENA CARRETERA", "ANUNCIO DE ELECCIONES EN LOS SANTOS", "SECCIÓN DE CLASIFICADOS", "PINK VELVET STUDIO ABRE SUS PUERTAS CON UNA INAUGURACIÓN A RITMO DE MÚSICA", "MÁSCARAS ANTIFACES Y MUCHA COMPLICIDAD EN HORNBILLS", "CRISIS INMOBILIARIA: SANDY SHORES PONE EL FOCO EN LA ACUMULACIÓN DE VIVIENDAS", "SHUFFLE HUB LLEGA A DEL PERRO PIER", "JORNADA DE REFLEXIÓN MARCA LA RECTA FINAL DE LAS ELECCIONES EN SAN ANDREAS", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/PERI%C3%93DICO%2016-08/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2016-08/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 16-08`
     },
     {
@@ -166,7 +177,7 @@ const NEWSPAPER_COVERS = [
         title: "GODOFREDO EN LA CARCEL \"ME HE CONSTRUIDO UNA SUITE CON VUESTOS IMPUESTOS\" - EL LUNES ENTRA EN PRISIÓN",
         summary: "Este fin de semana las pistas vibraron con fuerza con la disputa de la carreras de Fórmula 1 y Fórmula 2, en un evento cargado de emoción y momentos de alta tensión.",
         index: ["¡EMOCIÓN, TENSIÓN Y ESPECTÁCULO EN EL GRAN PREMIO!", "LA UNIVERSIDAD DE LOS SANTOS CELEBRA SU 2º GRADUACIÓN", "EL \"REY\" GODOFREDO Y LIDIA BROWN CONDENADOS TRAS JUICIO RÁPIDO", "SECCIÓN DE ANUNCIOS", "¡ÉXITO ROTUNDO EN LAS CARRERAS 1/4 DE MILLA DE SANDY SHORES!", "SAN ANDREAS ENDURECE LA LEY DE ORDEN PÚBLICO Y REGULA EL USO DE MEGÁFONOS", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/PERI%C3%93DICO%2010-05/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2010-05/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 10-05`
     },
     {
@@ -176,7 +187,7 @@ const NEWSPAPER_COVERS = [
         title: "INAUGURACIÓN DE WU-CHANG STUDIOS \"LA CREATIVIDAD LLEGA A LA CIUDAD\" - LIL FRANK CIERRA EL SHOW",
         summary: "El pasado 24 de abril, WU-Chan Studios, conocido popularmente como Wiwang Sudio, clebró su inauguración oficial en la Ciudad de Los Santos con una velada elegante y agradable.",
         index: ["INAUGURACIÓN POR TODO LO ALTO DE WU-CHANG STUDIOS EN LOS SANTOS", "REAPERTURA DEL YELLOW JACK EN LOS SANTOS", "ÉXITO EN EL ESTRENO DE LA FÓRMULA GEN EN SAN ANDREAS", "¡LA CARRERA MÁS SALVAJE DEL AÑO!", "SECCIÓN DE ENTRETENIMIENTO"],
-        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/03.05/1.png",
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/03.05/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/03.05`
     }
 ];
@@ -190,22 +201,22 @@ const FAKE_ADS = [
         body: "Compra hoy un lanzacohetes guiado y llévate gratis una gorra patriótica. Sin preguntas, sin esperas, sin sentido común. ¡Segunda Enmienda al máximo!",
         footer: "Válido en todas las tiendas de San Andreas. No apuntar hacia dentro del local.",
         icon: "fa-gun",
-        imageUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Anuncios%20Falsos/Ammu%20nation.png",
+        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/Ammu%20nation.png",
         hideText: false,
         badge: "OFERTA EXPLOSIVA"
     },
     {
-        imageUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Anuncios%20Falsos/Brain_Implosion_Energy.png",
+        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/Brain_Implosion_Energy.png",
         hideText: true, // Ejemplo de anuncio que ya tiene todo el texto en su imagen
         badge: "BEBIDAS"
     },
     {
-        imageUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Anuncios%20Falsos/Almohada%20que%20cuenta%20chistes%20malos.png",
+        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/Almohada%20que%20cuenta%20chistes%20malos.png",
         hideText: true, // Ejemplo de anuncio que ya tiene todo el texto en su imagen
         badge: "PARA HOGAR"
     },
     {
-        imageUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Anuncios%20Falsos/DragonRoshi.png",
+        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/DragonRoshi.png",
         hideText: true, // Ejemplo de anuncio que ya tiene todo el texto en su imagen
         badge: "MODA"
     },
