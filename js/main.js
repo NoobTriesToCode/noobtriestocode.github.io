@@ -10,6 +10,16 @@ const GITHUB_REPO_BASE = "https://github.com/NoobTriesToCode/archivo-weazel-news
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
 const NEWSPAPER_COVERS = [
     {
+        id: 17,
+        date: "07 Diciembre 2026",
+        category: "Periódico",
+        title: "VISITA GUIADA A FORT ZANCUDO - LA BASE MILITAR DESDE DENTRO",
+        summary: "Dis cazas para pilotos de élite, helicópteros y una gran nave que mueve las hélices a su antojo, de esta última el hermano del teniente nos hizo una fantástica demostración.",
+        index: ["VISITA GUIADA A FORT ZANCUDO", "DE NIEVE Y FUEGO", "REINAUGURACIÓN DEL VANILLA", "MOVIDA EN LA ZONA ALTA", "LA PÉRDIDA COMO APRENDIZAJE", "REFLEXION DE UN CIUDADANO ANÓNIMO", "SECCIÓN DE PUBLICIDAD", "SECCIÓN DE ENTRETENIMIENTO"],
+        coverUrl: "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main/Periodicos/07-12/07-12-p%C3%A1gina001.png",
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/07-12`
+    },
+    {
         id: 16,
         date: "30 Noviembre 2026",
         category: "Periódico",
