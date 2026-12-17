@@ -11,6 +11,26 @@ const GITHUB_COVER_URL = "https://raw.githubusercontent.com/NoobTriesToCode/arch
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
 const NEWSPAPER_COVERS = [
     {
+        id: 20,
+        date: "17 Diciembre 2026",
+        category: "Especial",
+        title: "CONSEJOS DEL JUAN",
+        summary: "Anécdotas, recetas raras, historias y más",
+        index: ["Recetas del Juan", "Manías", "Relicario de frases", "Como vestir bien"],
+        coverUrl: `${GITHUB_COVER_URL}/Especiales/Juan%20Comic/Las%20Historias%20de%20Juan%200.png`,
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Juan Comic`
+    },
+    {
+        id: 19,
+        date: "16 Diciembre 2026",
+        category: "Especial",
+        title: "CONSEJOS DEL JUAN",
+        summary: "Anécdotas, recetas raras, historias y más",
+        index: ["Recetas del Juan", "Manías", "Relicario de frases", "Como vestir bien"],
+        coverUrl: `${GITHUB_COVER_URL}/Especiales/Juan%20Libro/juanlibro-01.png`,
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Juan Libro`
+    },
+    {
         id: 18,
         date: "14 Diciembre 2026",
         category: "Periódico",
