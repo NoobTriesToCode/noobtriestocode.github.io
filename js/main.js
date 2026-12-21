@@ -6,12 +6,23 @@
  * ============================================================================
  */
 const GITHUB_REPO_BASE = "https://github.com/NoobTriesToCode/archivo-weazel-news";
-const GITHUB_COVER_URL = "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main"
+const GITHUB_COVER_URL = "https://raw.githubusercontent.com/NoobTriesToCode/archivo-weazel-news/main";
+
+// Asigna IDs automáticamente sin tener que renumerar al insertar elementos en medio.
+// Si un objeto ya define un `id` numérico explícito, se respeta.
+function normalizeCollection(items, { descending = false } = {}) {
+    const total = items.length;
+    return items.map((item, index) => ({
+        ...item,
+        id: typeof item.id === "number"
+            ? item.id
+            : (descending ? total - index : index + 1)
+    }));
+}
 
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
-const NEWSPAPER_COVERS = [
+const NEWSPAPER_COVERS = normalizeCollection([
     {
-        id: 22,
         date: "17 Diciembre 2026",
         category: "Especial",
         title: "CONSEJOS DEL JUAN",
@@ -21,7 +32,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Juan Comic`
     },
     {
-        id: 21,
         date: "16 Diciembre 2026",
         category: "Especial",
         title: "CONSEJOS DEL JUAN",
@@ -31,7 +41,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Juan Libro`
     },
     {
-        id: 20,
         date: "14 Diciembre 2026",
         category: "Periódico",
         title: "SANTA LLEGA A SAN ANDREAS CON REGALOS Y ENEMIGOS - UNA NAVIDAD ATROPELLADA",
@@ -41,7 +50,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/14-12`
     },
     {
-        id: 19,
         date: "07 Diciembre 2026",
         category: "Periódico",
         title: "VISITA GUIADA A FORT ZANCUDO - LA BASE MILITAR DESDE DENTRO",
@@ -51,7 +59,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/07-12`
     },
     {
-        id: 18,
         date: "30 Noviembre 2026",
         category: "Periódico",
         title: "UNA VISITA SORPRESA - ABDUCCIÓN EN LOS SANTOS",
@@ -61,7 +68,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/30-11`
     },
     {
-        id: 17,
         date: "23 Noviembre 2026",
         category: "Especial",
         title: "Bajo la estrella metálica",
@@ -71,7 +77,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Bajo la estrella metálica`
     },
     {
-        id: 16,
         date: "23 Noviembre 2026",
         category: "Periódico",
         title: "TIROTEO EN EL HOSPITAL - ¿QUEDAN LUGARES SEGUROS?",
@@ -81,7 +86,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/23-11`
     },
     {
-        id: 15,
         date: "16 Noviembre 2026",
         category: "Periódico",
         title: "DÍA DE ELECCIONES - LA FIESTA DE LA DEMOCRÁCIA",
@@ -91,7 +95,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/16-11`
     },
     {
-        id: 14,
         date: "09 Noviembre 2026",
         category: "Periódico",
         title: "EL FUTURO DE LOS SANTOS - ELECCIONES GENERALES 15 DE NOVIEMBRE",
@@ -101,7 +104,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/09-11`
     },
     {
-        id: 13,
         date: "3 Noviembre 2026",
         category: "Revista",
         title: "WEAZEL MAGAZINE - CEREBROS EN SHOCK",
@@ -111,7 +113,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Revistas/Revista Halloween 2026`
     },
     {
-        id: 12,
         date: "26 Octubre 2026",
         category: "Periódico",
         title: "APAGÓN EN LOS SANTOS - ATENTADO A LA CIUDAD",
@@ -121,7 +122,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/26-10`
     },
     {
-        id: 11,
         date: "21 Octubre 2026",
         category: "Periódico",
         title: "RENUNCIA EN BLOQUE - DESPEDIDA DE UN HÉROE",
@@ -131,7 +131,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 21-09`
     },
     {
-        id: 10,
         date: "14 Octubre 2026",
         category: "Periódico",
         title: "SEMBRÓ EL PÁNICO - EXPLOSIONES POR DOQUIER",
@@ -141,7 +140,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 14-09`
     },
     {
-        id: 9,
         date: "06 Octubre 2026",
         category: "Periódico",
         title: "LOS SANTOS EN PELIGRO - AMENAZA DE BOMBA EN LA PRESA",
@@ -151,7 +149,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 06-09`
     },
     {
-        id: 8,
         date: "03 Octubre 2026",
         category: "Revista",
         title: "WEAZEL MAGAZINE EDICIÓN VERANO 2026",
@@ -161,7 +158,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Revistas/Weazel magazine VERANO 2026`
     },
     {
-        id: 7,
         date: "30 Agosto 2026",
         category: "Periódico",
         title: "NUEVA ETAPA COMIENZA - P.I.P.A. NOMBRADO GOBIERNO",
@@ -171,7 +167,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 30-08`
     },
     {
-        id: 6,
         date: "23 Agosto 2026",
         category: "Periódico",
         title: "MAYORÍA ABSOLUTA - P.I.P.A. GOBERNARÁ LOS SANTOS",
@@ -181,7 +176,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 23-08`
     },
     {
-        id: 5,
         date: "16 Agosto 2026",
         category: "Periódico",
         title: "MÁS SUCESOS EXTRAÑOS - LLUVIA DE ASTRONAUTAS",
@@ -191,27 +185,22 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 16-08`
     },
     {
-        id: 4,
         date: "27 Mayo 2026",
         category: "Especial",
         title: "WEAZEL SPECIAL DOJ",
         summary: "LA CÚPULA DEL DOJ INVESTIGADA",
-        //index: ["Recetas del Juan", "Manías", "Relicario de frases", "Como vestir bien"],
         coverUrl: `${GITHUB_COVER_URL}/Especiales/Weazel%20Special%20Doj/Weazel%20Special%20Doj-1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Weazel Special Doj`
     },
     {
-        id: 3,
         date: "21 Mayo 2026",
         category: "Especial",
         title: "SUSHI BAR",
         summary: "Acercando Japón a tu paladar",
-        //index: ["Recetas del Juan", "Manías", "Relicario de frases", "Como vestir bien"],
         coverUrl: `${GITHUB_COVER_URL}/Especiales/Sushi%20Bar/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Sushi Bar`
     },
     {
-        id: 2,
         date: "10 Mayo 2026",
         category: "Periódico",
         title: "GODOFREDO EN LA CARCEL \"ME HE CONSTRUIDO UNA SUITE CON VUESTOS IMPUESTOS\" - EL LUNES ENTRA EN PRISIÓN",
@@ -221,7 +210,6 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 10-05`
     },
     {
-        id: 1,
         date: "03 Mayo 2026",
         category: "Periódico",
         title: "INAUGURACIÓN DE WU-CHANG STUDIOS \"LA CREATIVIDAD LLEGA A LA CIUDAD\" - LIL FRANK CIERRA EL SHOW",
@@ -230,10 +218,10 @@ const NEWSPAPER_COVERS = [
         coverUrl: `${GITHUB_COVER_URL}/Periodicos/03.05/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/03.05`
     }
-];
+], { descending: true });
 
 // Banco de Anuncios Falsos Cómicos del Universo GTA V
-const FAKE_ADS = [
+const FAKE_ADS = normalizeCollection([
     {
         brand: "AMMU-NATION",
         tagline: "¡Protege tu familia de tus vecinos!",
@@ -241,23 +229,23 @@ const FAKE_ADS = [
         body: "Compra hoy un lanzacohetes guiado y llévate gratis una gorra patriótica. Sin preguntas, sin esperas, sin sentido común. ¡Segunda Enmienda al máximo!",
         footer: "Válido en todas las tiendas de San Andreas. No apuntar hacia dentro del local.",
         icon: "fa-gun",
-        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/Ammu%20nation.png",
+        imageUrl: `${GITHUB_COVER_URL}/Anuncios%20Falsos/Ammu%20nation.png`,
         hideText: false,
         badge: "OFERTA EXPLOSIVA"
     },
     {
-        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/Brain_Implosion_Energy.png",
-        hideText: true, // Ejemplo de anuncio que ya tiene todo el texto en su imagen
+        imageUrl: `${GITHUB_COVER_URL}/Anuncios%20Falsos/Brain_Implosion_Energy.png`,
+        hideText: true,
         badge: "BEBIDAS"
     },
     {
-        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/Almohada%20que%20cuenta%20chistes%20malos.png",
-        hideText: true, // Ejemplo de anuncio que ya tiene todo el texto en su imagen
+        imageUrl: `${GITHUB_COVER_URL}/Anuncios%20Falsos/Almohada%20que%20cuenta%20chistes%20malos.png`,
+        hideText: true,
         badge: "PARA HOGAR"
     },
     {
-        imageUrl: "${GITHUB_COVER_URL}/Anuncios%20Falsos/DragonRoshi.png",
-        hideText: true, // Ejemplo de anuncio que ya tiene todo el texto en su imagen
+        imageUrl: `${GITHUB_COVER_URL}/Anuncios%20Falsos/DragonRoshi.png`,
+        hideText: true,
         badge: "MODA"
     },
     {
@@ -314,7 +302,8 @@ const FAKE_ADS = [
         icon: "fa-tree",
         badge: "EDICIÓN RÚSTICA"
     }
-];
+]);
+
 
 /**
  * ============================================================================
