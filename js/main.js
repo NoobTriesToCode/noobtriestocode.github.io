@@ -11,7 +11,7 @@ const GITHUB_COVER_URL = "https://raw.githubusercontent.com/NoobTriesToCode/arch
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
 const NEWSPAPER_COVERS = [
     {
-        id: 21,
+        id: 22,
         date: "17 Diciembre 2026",
         category: "Especial",
         title: "CONSEJOS DEL JUAN",
@@ -21,7 +21,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Juan Comic`
     },
     {
-        id: 20,
+        id: 21,
         date: "16 Diciembre 2026",
         category: "Especial",
         title: "CONSEJOS DEL JUAN",
@@ -31,7 +31,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Juan Libro`
     },
     {
-        id: 19,
+        id: 20,
         date: "14 Diciembre 2026",
         category: "Periódico",
         title: "SANTA LLEGA A SAN ANDREAS CON REGALOS Y ENEMIGOS - UNA NAVIDAD ATROPELLADA",
@@ -41,7 +41,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/14-12`
     },
     {
-        id: 18,
+        id: 19,
         date: "07 Diciembre 2026",
         category: "Periódico",
         title: "VISITA GUIADA A FORT ZANCUDO - LA BASE MILITAR DESDE DENTRO",
@@ -51,7 +51,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/07-12`
     },
     {
-        id: 17,
+        id: 18,
         date: "30 Noviembre 2026",
         category: "Periódico",
         title: "UNA VISITA SORPRESA - ABDUCCIÓN EN LOS SANTOS",
@@ -61,7 +61,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/30-11`
     },
     {
-        id: 16,
+        id: 17,
         date: "23 Noviembre 2026",
         category: "Especial",
         title: "Bajo la estrella metálica",
@@ -71,7 +71,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Bajo la estrella metálica`
     },
     {
-        id: 15,
+        id: 16,
         date: "23 Noviembre 2026",
         category: "Periódico",
         title: "TIROTEO EN EL HOSPITAL - ¿QUEDAN LUGARES SEGUROS?",
@@ -81,7 +81,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/23-11`
     },
     {
-        id: 14,
+        id: 15,
         date: "16 Noviembre 2026",
         category: "Periódico",
         title: "DÍA DE ELECCIONES - LA FIESTA DE LA DEMOCRÁCIA",
@@ -91,7 +91,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/16-11`
     },
     {
-        id: 13,
+        id: 14,
         date: "09 Noviembre 2026",
         category: "Periódico",
         title: "EL FUTURO DE LOS SANTOS - ELECCIONES GENERALES 15 DE NOVIEMBRE",
@@ -101,7 +101,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/09-11`
     },
     {
-        id: 12,
+        id: 13,
         date: "3 Noviembre 2026",
         category: "Revista",
         title: "WEAZEL MAGAZINE - CEREBROS EN SHOCK",
@@ -111,7 +111,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Revistas/Revista Halloween 2026`
     },
     {
-        id: 11,
+        id: 12,
         date: "26 Octubre 2026",
         category: "Periódico",
         title: "APAGÓN EN LOS SANTOS - ATENTADO A LA CIUDAD",
@@ -121,7 +121,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/26-10`
     },
     {
-        id: 10,
+        id: 11,
         date: "21 Octubre 2026",
         category: "Periódico",
         title: "RENUNCIA EN BLOQUE - DESPEDIDA DE UN HÉROE",
@@ -131,7 +131,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 21-09`
     },
     {
-        id: 9,
+        id: 10,
         date: "14 Octubre 2026",
         category: "Periódico",
         title: "SEMBRÓ EL PÁNICO - EXPLOSIONES POR DOQUIER",
@@ -141,7 +141,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 14-09`
     },
     {
-        id: 8,
+        id: 9,
         date: "06 Octubre 2026",
         category: "Periódico",
         title: "LOS SANTOS EN PELIGRO - AMENAZA DE BOMBA EN LA PRESA",
@@ -151,7 +151,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 06-09`
     },
     {
-        id: 7,
+        id: 8,
         date: "03 Octubre 2026",
         category: "Revista",
         title: "WEAZEL MAGAZINE EDICIÓN VERANO 2026",
@@ -161,7 +161,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Revistas/Weazel magazine VERANO 2026`
     },
     {
-        id: 6,
+        id: 7,
         date: "30 Agosto 2026",
         category: "Periódico",
         title: "NUEVA ETAPA COMIENZA - P.I.P.A. NOMBRADO GOBIERNO",
@@ -171,7 +171,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 30-08`
     },
     {
-        id: 5,
+        id: 6,
         date: "23 Agosto 2026",
         category: "Periódico",
         title: "MAYORÍA ABSOLUTA - P.I.P.A. GOBERNARÁ LOS SANTOS",
@@ -181,7 +181,7 @@ const NEWSPAPER_COVERS = [
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 23-08`
     },
     {
-        id: 4,
+        id: 5,
         date: "16 Agosto 2026",
         category: "Periódico",
         title: "MÁS SUCESOS EXTRAÑOS - LLUVIA DE ASTRONAUTAS",
@@ -189,6 +189,16 @@ const NEWSPAPER_COVERS = [
         index: ["MISTERIO EN LOS SANTOS: ASTRONAUTAS APARECEN TIRADOS EN PLENA CARRETERA", "ANUNCIO DE ELECCIONES EN LOS SANTOS", "SECCIÓN DE CLASIFICADOS", "PINK VELVET STUDIO ABRE SUS PUERTAS CON UNA INAUGURACIÓN A RITMO DE MÚSICA", "MÁSCARAS ANTIFACES Y MUCHA COMPLICIDAD EN HORNBILLS", "CRISIS INMOBILIARIA: SANDY SHORES PONE EL FOCO EN LA ACUMULACIÓN DE VIVIENDAS", "SHUFFLE HUB LLEGA A DEL PERRO PIER", "JORNADA DE REFLEXIÓN MARCA LA RECTA FINAL DE LAS ELECCIONES EN SAN ANDREAS", "SECCIÓN DE ENTRETENIMIENTO"],
         coverUrl: `${GITHUB_COVER_URL}/Periodicos/PERI%C3%93DICO%2016-08/1.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/PERIÓDICO 16-08`
+    },
+    {
+        id: 4,
+        date: "27 Mayo 2026",
+        category: "Especial",
+        title: "WEAZEL SPECIAL DOJ",
+        summary: "LA CÚPULA DEL DOJ INVESTIGADA",
+        //index: ["Recetas del Juan", "Manías", "Relicario de frases", "Como vestir bien"],
+        coverUrl: `${GITHUB_COVER_URL}/Especiales/Weazel%20Special%20Doj/Weazel%20Special%20Doj-1.png`,
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Weazel Special Doj`
     },
     {
         id: 3,
