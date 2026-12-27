@@ -23,11 +23,20 @@ function normalizeCollection(items, { descending = false } = {}) {
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
 const NEWSPAPER_COVERS = normalizeCollection([
     {
+        date: "22 Diciembre 2026",
+        category: "Revista",
+        title: "TRADICIONES NAVIDEÑAS",
+        summary: "Guías y consejos para sobrevivir a la navidad. Gastronomía en estas fechas. Curiosidades festivas",
+        index: ["Guía de regalos", "Tradiciones navideñas", "La leyenda de Krampus", "Sobrevivir a cenas de empresa", "Navidad, tres países y nueve sabores", "Navidades a lo grande", "La navidad se viste de rojo, verde y blanco", "Ganador del concurso de fotografía", "Record A Studios", "Los ángeles del chirri", "Horóscopo", "Encuentra las diferencias"],
+        coverUrl: `${GITHUB_COVER_URL}/Revistas/Revista%20Diciembre%202026/REVISTA%20DICIEMBRE-p%C3%A1gina001.png`,
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Revistas/Revista Diciembre 2026`
+    },
+    {
         date: "17 Diciembre 2026",
         category: "Especial",
-        title: "CONSEJOS DEL JUAN",
-        summary: "Anécdotas, recetas raras, historias y más",
-        index: ["Recetas del Juan", "Manías", "Relicario de frases", "Como vestir bien"],
+        title: "LAS HISTORIAS DEL JUAN",
+        summary: "El hombre, el mito, la leyenda",
+        index: [""],
         coverUrl: `${GITHUB_COVER_URL}/Especiales/Juan%20Comic/Las%20Historias%20de%20Juan%200.png`,
         githubUrl: `${GITHUB_REPO_BASE}/blob/main/Especiales/Juan Comic`
     },
