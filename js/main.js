@@ -23,6 +23,15 @@ function normalizeCollection(items, { descending = false } = {}) {
 // Lista de portadas de tus periódicos (Ordenadas de más reciente a más antigua)
 const NEWSPAPER_COVERS = normalizeCollection([
     {
+        date: "28 Diciembre 2026",
+        category: "Periódico",
+        title: "RENOVACION DE LA JEFATURA DE POLICÍA",
+        summary: "Una nueva etapa en S.A.P.D",
+        index: ["Gala especial de la S.A.P.D", "Nueva tienda misteriosa", "Robo en el hospital... O no", "Torneo de boxeo de Zeta Gym", "¿Quitanieves?", "Mercadillo navideño", "Ganadores de la lotería de navidad", "Seccion de entretenimiento"],
+        coverUrl: `${GITHUB_COVER_URL}/Periodicos/28-12/28-12-p%C3%A1gina001.png`,
+        githubUrl: `${GITHUB_REPO_BASE}/blob/main/Periodicos/28-12`
+    },
+    {
         date: "22 Diciembre 2026",
         category: "Revista",
         title: "TRADICIONES NAVIDEÑAS",
